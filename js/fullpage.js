@@ -5,9 +5,11 @@
 (function () {
     'use strict';
 
+    var sections    = document.querySelectorAll('.fullpage-section');
+    if (!sections.length) return;
+
     if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
 
-    var sections    = document.querySelectorAll('.fullpage-section');
     var navDots     = document.querySelectorAll('.nav-dot');
     var mobileDots  = document.querySelectorAll('.mobile-section-dot');
     var currentSection = 0;
