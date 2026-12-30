@@ -21,7 +21,7 @@
             "hostAddress": "0.0.0.0"
         }
     },
-    "postStartCommand": "bundle install && bundle exec jekyll serve --host 0.0.0.0 --port 4000 --livereload --force_polling",
+    "postStartCommand": "bundle install && printf '\\nOpen the forwarded site at http://127.0.0.1:4000/conference/\\nJekyll reports 0.0.0.0 as its listening address, not the browser address.\\n\\n' && bundle exec jekyll serve --host 0.0.0.0 --port 4000 --livereload --force_polling",
     "customizations": {
         "vscode": {
             "settings": {
