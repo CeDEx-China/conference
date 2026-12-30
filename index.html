@@ -1,11 +1,117 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=./2026/">
-    <title>CeDEx China Conference</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore upcoming and past CeDEx China conferences.">
+    <meta name="theme-color" content="#002147">
+    <title>CeDEx China Annual Conference</title>
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #fff;
+            color: #10263b;
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+        }
+        .container { max-width: 930px; margin-inline: auto; padding-inline: 1.5rem; }
+        header { background: #002147; color: #fff; padding: 3.5rem 0; }
+        .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20.4rem); grid-template-areas: "title logos" "nav nav"; align-items: center; gap: .75rem 2rem; }
+        .hero-title { grid-area: title; }
+        .hero-logos { grid-area: logos; display: flex; width: 100%; align-items: center; gap: 1.5rem; }
+        .hero-logo { display: block; width: min(9.9rem, calc((100% - 1.5rem) / 2)); height: auto; filter: brightness(0) invert(1); }
+        .unnc-logo { position: relative; width: min(9rem, calc((100% - 1.5rem) / 2)); }
+        .unnc-logo img { display: block; width: 100%; height: auto; }
+        /* Remove the crest's dark background while preserving its white details. */
+        .unnc-logo-crest { clip-path: inset(0 62% 0 0); filter: url(#unnc-crest-white); }
+        .unnc-logo-text { position: absolute; inset: 0; clip-path: inset(0 0 0 38%); filter: brightness(0) invert(1); }
+        .hero-nav { grid-area: nav; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+        .hero-nav a { color: #fff; font-size: .9rem; }
+        .hero-nav a:focus-visible { outline-color: #fff; }
+        h1 { margin: 0; font-size: clamp(1.75rem, 4vw, 2.4rem); line-height: 1.2; }
+        main { padding-block: 2rem 2.5rem; }
+        .editions { display: grid; gap: 2rem; }
+        h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+        ul { margin: 0; padding-left: 1.25rem; }
+        li + li { margin-top: .75rem; }
+        .description { display: block; color: #5f6e7c; }
+        .upcoming { margin-block: 1.5rem; border-left: 3px solid #007b87; padding: .75rem 0 .75rem 1rem; }
+        .upcoming h2 { margin-bottom: 1rem; }
+        .upcoming-description { margin: 0; color: #5f6e7c; }
+        .past-conferences h2 { font-size: 1.15rem; font-weight: 600; }
+        .past-editions { list-style: none; padding: 0; }
+        .past-editions li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem 1rem; border-top: 1px solid #d7dfe5; padding: .65rem 0; line-height: 1.55; }
+        .past-editions li + li { margin-top: 0; }
+        .edition-title { display: block; font-weight: 500; }
+        .edition-meta, .past-editions .description { color: #5f6e7c; font-size: .92rem; }
+        .edition-meta { text-align: right; }
+        .edition-location { display: block; }
+        a { color: #10263b; text-underline-offset: .16em; }
+        a:hover { text-decoration-thickness: .12em; }
+        a:focus-visible { outline: 2px solid #10263b; outline-offset: 2px; }
+        .edition-title a::after { content: " →"; }
+        @media (max-width: 650px) {
+            .hero-layout { grid-template-columns: 1fr; grid-template-areas: "title" "logos" "nav"; gap: 1rem; }
+            .hero-logos { width: min(100%, 20.4rem); justify-self: end; }
+            .past-editions li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+            .edition-meta { text-align: left; }
+        }
+    </style>
 </head>
 <body>
-    <p>Redirecting to latest conference… <a href="./2026/">Click here</a> if not redirected.</p>
+    <header>
+        <div class="container hero-layout">
+            <h1 class="hero-title">Annual Conference</h1>
+            <div class="hero-logos">
+                <img class="hero-logo" src="{{ '/assets/img/cedex-logo-proposed.png' | relative_url }}" alt="CeDEx China">
+                <span class="unnc-logo">
+                    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+                        <filter id="unnc-crest-white" color-interpolation-filters="sRGB">
+                            <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .244 .822 .083 0 -.149" />
+                        </filter>
+                    </svg>
+                    <img class="unnc-logo-crest" src="{{ '/assets/img/unnc-logo.png' | relative_url }}" alt="University of Nottingham Ningbo China">
+                    <img class="unnc-logo-text" src="{{ '/assets/img/unnc-logo.png' | relative_url }}" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <nav class="hero-nav" aria-label="Related websites">
+                <a href="https://www.nottingham.edu.cn/en/humanities-and-social-sciences/schools-and-department/economics/research/research-centres/cedex-china/home.aspx" target="_blank" rel="noopener noreferrer">CeDEx China</a>
+                <a href="https://www.nottingham.edu.cn/en/humanities-and-social-sciences/schools-and-department/economics/home.aspx" target="_blank" rel="noopener noreferrer">School of Economics</a>
+                <a href="https://www.nottingham.edu.cn/en/index.aspx" target="_blank" rel="noopener noreferrer">University of Nottingham Ningbo China</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        {% assign upcoming_editions = site.data.editions | where: "status", "upcoming" %}
+        {% assign past_editions = site.data.editions | where: "status", "past" %}
+        <div class="editions">
+            <section class="upcoming" aria-labelledby="upcoming-heading">
+                <h2 id="upcoming-heading">Upcoming CeDEx China Conference</h2>
+                {% for edition in upcoming_editions %}
+                {% if edition.url and edition.url != empty %}<p><a href="{{ edition.url | relative_url }}">{{ edition.title | escape }}</a></p>{% endif %}
+                {% if edition.description %}<p class="upcoming-description">{{ edition.description | escape }}</p>{% endif %}
+                {% endfor %}
+            </section>
+            <section class="past-conferences" aria-labelledby="past-heading">
+                <h2 id="past-heading">Past Conferences</h2>
+                <ul class="past-editions">
+                    {% for edition in past_editions %}
+                    <li>
+                        <div>
+                            <span class="edition-title">{% if edition.url and edition.url != empty %}<a href="{{ edition.url | relative_url }}">{{ edition.title | escape }}</a>{% else %}{{ edition.title | escape }}{% endif %}</span>
+                            {% if edition.description %}<span class="description">{{ edition.description | escape }}</span>{% endif %}
+                        </div>
+                        <span class="edition-meta">{% if edition.date %}{{ edition.date | escape }} {% endif %}{{ edition.year }}{% if edition.location %}<span class="edition-location">{{ edition.location | escape }}</span>{% endif %}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </div>
+    </main>
 </body>
 </html>

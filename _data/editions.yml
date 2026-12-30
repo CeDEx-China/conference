@@ -1,6 +1,32 @@
 - year: 2027
-  url: "/2027/"
-  status: "active"
+  title: "6th CeDEx China Conference"
+  status: "upcoming"
+  description: "More details will be announced soon."
 - year: 2026
+  title: "5th CeDEx China & 4th CHE Conference"
   url: "/2026/"
-  status: "active"
+  status: "past"
+  date: "24–25 June"
+  location: "Ningbo, China"
+  description: "Behaviour, Experiments, and Health."
+- year: 2025
+  title: "4th CeDEx China Workshop"
+  status: "past"
+  date: "24–25 May"
+  location: "Ningbo, China"
+  description: "Field experiments, cognitive bias and behavioural theory."
+- year: 2024
+  title: "3rd CeDEx China Workshop"
+  status: "past"
+  date: "8–9 June"
+  location: "Ningbo, China"
+- year: 2023
+  title: "2nd CeDEx China Workshop"
+  status: "past"
+  date: "5–6 May"
+  location: "Ningbo, China"
+- year: 2019
+  title: "Inaugural CeDEx China Workshop"
+  status: "past"
+  date: "22–23 November"
+  location: "Ningbo, China"

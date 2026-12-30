@@ -16,7 +16,9 @@
             </button>
             <div class="editions-dropdown" role="menu">
                 {% for edition in site.data.editions %}
+                {% if edition.url and edition.url != empty %}
                 <a href="{{ edition.url | relative_url }}" class="editions-item" role="menuitem">{{ edition.year }}</a>
+                {% endif %}
                 {% endfor %}
             </div>
         </div>
